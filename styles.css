@@ -217,9 +217,7 @@ a:hover {
 }
 
 .avatar {
-  width: 160px;
-  height: 160px;
-  border-radius: 50%;
+  width: min(100%, 240px);
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -234,8 +232,7 @@ a:hover {
 
 .avatar-image {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
   display: block;
 }
 
