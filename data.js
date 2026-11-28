@@ -29,9 +29,9 @@ const siteData = {
   about: {
     title: "About Me",
     paragraphs: [
-      "I'm a Computer Science undergraduate in the <strong>Young Gifted Class at Xi'an Jiaotong University</strong>. My research focuses on <strong>embodied intelligence and humanoid robotics</strong>, including VLA models, world models, and reinforcement learning.",
-      "I am a research intern at <a href=\"https://scalelab-sjtu.github.io/index.html\" target=\"_blank\" rel=\"noreferrer\"><strong>SJTU's ScaleLab</strong></a>, advised by <a href=\"https://yaomarkmu.github.io/\" target=\"_blank\" rel=\"noreferrer\"><strong>Prof. Yao Mu</strong></a>, and an algorithm intern at <a href=\"https://www.limxdynamics.com/\" target=\"_blank\" rel=\"noreferrer\"><strong>LimX Dynamics</strong></a>, working on humanoid whole-body manipulation and world models.",
-      "Outside research, I enjoy climbing, frisbee, and guitar. <a href=\"./assets/wechat-qr.jpg\" data-wechat-trigger aria-haspopup=\"dialog\" aria-controls=\"wechat-contact\">Feel free to connect!</a>"
+      "I'm an undergraduate studying computer science at <strong>Xi'an Jiaotong University (XJTU)</strong>, where I entered the <strong>Young Gifted Class</strong> at age 15. I'm interested in <strong>embodied intelligence and humanoid robotics</strong>, especially vision-language-action (VLA) models, world models, and reinforcement learning.",
+      "I work with <a href=\"https://yaomarkmu.github.io/\" target=\"_blank\" rel=\"noreferrer\"><strong>Prof. Yao Mu</strong></a> as a research intern at <a href=\"https://scalelab-sjtu.github.io/index.html\" target=\"_blank\" rel=\"noreferrer\"><strong>ScaleLab, Shanghai Jiao Tong University</strong></a>. I'm also an algorithm intern at <a href=\"https://www.limxdynamics.com/\" target=\"_blank\" rel=\"noreferrer\"><strong>LimX Dynamics</strong></a>. My current work focuses on whole-body manipulation for humanoid robots.",
+      "In my free time, I enjoy climbing, frisbee, and playing guitar. If you'd like to talk research or explore a collaboration, feel free to <a href=\"./assets/wechat-qr.jpg\" data-wechat-trigger aria-haspopup=\"dialog\" aria-controls=\"wechat-contact\">reach out on WeChat</a>."
     ],
     notice:
       "I am currently seeking Fall 2029 Ph.D. opportunities. If my research interests align with yours, please feel free to contact me."
