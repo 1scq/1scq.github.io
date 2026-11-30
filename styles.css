@@ -829,7 +829,8 @@ a:hover {
 }
 
 .experience-logo:is(.experience-logo--light, .experience-logo--dark) {
-  right: clamp(8px, 2vw, 24px);
+  right: 32px;
+  width: min(39%, 317px, calc(100% - 395px));
 }
 
 .experience-logo--dark,
@@ -1522,8 +1523,9 @@ a:hover {
 
   .experience-logo:is(.experience-logo--light, .experience-logo--dark) {
     top: auto;
-    bottom: 4px;
-    width: 36%;
+    right: 12px;
+    bottom: 8px;
+    width: 32%;
     transform: none;
   }
 
@@ -1535,7 +1537,8 @@ a:hover {
 
 @media (max-width: 360px) {
   .experience-logo:is(.experience-logo--light, .experience-logo--dark) {
-    width: 26%;
+    right: 8px;
+    width: 23%;
   }
 }
 
