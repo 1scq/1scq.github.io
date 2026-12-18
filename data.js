@@ -292,8 +292,8 @@ const siteData = {
       date: "2026/11",
       competition: "Robbyant LingBot Embodied AI Challenge",
       award: "Merit Award (14/1855)",
-      image: "./assets/certificates/lingbot-2026-inside.png",
-      certificateCover: "./assets/certificates/lingbot-2026-cover.jpeg",
+      image: "./assets/lingbot-2026-award.jpg",
+      imageType: "photo",
       role: "Finalist",
     },
     {

@@ -235,13 +235,14 @@ const renderProjects = (items) =>
 
 const renderHonors = (items) =>
   items
-    .map(
-      (item) => `
+    .map((item) => {
+      const imageType = item.imageType === "photo" ? "photo" : "certificate";
+      return `
         <li class="honor-item">
           ${item.image ? `
-            <button class="honor-image-wrapper" type="button" ${item.certificateCover ? `data-certificate-cover="${escapeHtml(item.certificateCover)}"` : ""} aria-haspopup="dialog" aria-label="${escapeHtml(`View certificate: ${item.competition} — ${item.award}`)}">
-              <img src="${escapeHtml(item.image)}" alt="${escapeHtml(`${item.competition} — ${item.award} certificate`)}" loading="lazy" decoding="async" />
-              <span class="honor-image-hint" aria-hidden="true">View certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            <button class="honor-image-wrapper" type="button" ${item.certificateCover ? `data-certificate-cover="${escapeHtml(item.certificateCover)}"` : ""} aria-haspopup="dialog" aria-label="${escapeHtml(`View ${imageType}: ${item.competition} — ${item.award}`)}">
+              <img src="${escapeHtml(item.image)}" alt="${escapeHtml(`${item.competition} — ${item.award} ${imageType}`)}" loading="lazy" decoding="async" />
+              <span class="honor-image-hint" aria-hidden="true">View ${imageType} <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
             </button>
           ` : `<div class="honor-image-placeholder" aria-hidden="true"></div>`}
           <div class="honor-card-top">
@@ -255,8 +256,8 @@ const renderHonors = (items) =>
             <p>${escapeHtml(item.competition)}</p>
           </div>
         </li>
-      `
-    )
+      `;
+    })
     .join("");
 
 const renderIntroContacts = () => {
