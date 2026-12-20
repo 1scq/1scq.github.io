@@ -287,6 +287,14 @@ const siteData = {
       ],
     },
   ],
+  links: [
+    { name: "蓝色奇夸克", avatar: "https://lsqkk.github.io/image/logo_blue.png", description: "无穷的远方，无数的人们，都和我有关。", url: "https://lsqkk.github.io" },
+    { name: "XJTU-AUTO2506", avatar: "https://raw.githubusercontent.com/lsqkk/image/main/202510131153031.png", description: "为世界之光。", url: "https://auto2506.github.io" },
+    { name: "Kumomayu", avatar: "https://kumomayu.pages.dev/profile.png", description: "侬好", url: "https://kumomayu.pages.dev/" },
+    { name: "Axi's Blog", avatar: "https://axi404.top/avatar/avatar.png", description: "一只可爱小猫", url: "https://axi404.top" },
+    { name: "K3vynf's Blog", avatar: "https://github.com/kevynf.png?size=256", description: "May the Force be with you.", url: "https://kevynf.github.io" },
+    { name: "lhx's Blog", avatar: "https://lhxzns.pages.dev/head.jpg", description: "Though time may steal the years away, may your heart remain as young as yesterday.", url: "https://lhxzns.pages.dev" },
+  ],
   honors: [
     {
       date: "2026/11",

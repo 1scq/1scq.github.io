@@ -1,0 +1,32 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import test from "node:test";
+import vm from "node:vm";
+
+const context = vm.createContext({});
+const data = readFileSync(new URL("../data.js", import.meta.url), "utf8");
+const script = readFileSync(new URL("../script.js", import.meta.url), "utf8");
+vm.runInContext(data, context);
+vm.runInContext(script.replace(/\ninit\(\);\s*$/, ""), context);
+
+test("Links keeps all six blog friends and opens each site in a new tab", () => {
+  const html = vm.runInContext("renderLinks(siteData.links)", context);
+  const urls = [...html.matchAll(/href="([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(urls, [
+    "https://lsqkk.github.io",
+    "https://auto2506.github.io",
+    "https://kumomayu.pages.dev/",
+    "https://axi404.top",
+    "https://kevynf.github.io",
+    "https://lhxzns.pages.dev",
+  ]);
+  assert.equal(html.match(/target="_blank" rel="noopener noreferrer"/g).length, 6);
+  assert.match(html, /无穷的远方，无数的人们，都和我有关。/);
+});
+
+test("friend cards escape text and keep an initial when the avatar is unavailable", () => {
+  const html = vm.runInContext('renderLinks([{name: "abc & def", description: "<hi>", url: "/", avatar: "missing.jpg"}])', context);
+  assert.match(html, /abc &amp; def/);
+  assert.match(html, /&lt;hi&gt;/);
+  assert.match(html, />\s*A\s*<img/);
+});

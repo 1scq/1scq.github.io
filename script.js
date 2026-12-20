@@ -233,6 +233,20 @@ const renderProjects = (items) =>
     </article>
   `).join("");
 
+const renderLinks = (items) =>
+  items.map(({ name, avatar, description, url }) => `
+    <a class="friend-card" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(description)}">
+      <span class="friend-avatar" aria-hidden="true">
+        ${escapeHtml(Array.from(name)[0].toUpperCase())}
+        <img src="${escapeHtml(avatar)}" alt="" loading="lazy" referrerpolicy="no-referrer" />
+      </span>
+      <span class="friend-copy">
+        <strong>${escapeHtml(name)}</strong>
+        <span>${escapeHtml(description)}</span>
+      </span>
+    </a>
+  `).join("");
+
 const renderHonors = (items) =>
   items
     .map((item) => {
@@ -305,6 +319,7 @@ const renderSidebar = () => {
         <a href="#publications">Publications</a>
         <a href="#projects">Open-source Projects</a>
         <a href="#honors">Honors</a>
+        <a href="#links">Links</a>
       </nav>
     </div>
     <div class="sidebar-bottom">
@@ -363,6 +378,10 @@ const renderContent = () => {
       <div id="honors-scroll" class="honors-scroll" tabindex="0" role="region" aria-label="Honors and awards">
         <ul class="honors-list">${renderHonors([...honors.filter((item) => item.image), ...honors.filter((item) => !item.image)])}</ul>
       </div>
+    </section>
+    <section id="links" class="section-block">
+      <h2>Links</h2>
+      <div class="friend-grid">${renderLinks(siteData.links)}</div>
     </section>
     <dialog id="wechat-contact" class="wechat-dialog" aria-labelledby="wechat-title" aria-describedby="wechat-description">
       <div class="wechat-heading">
@@ -598,6 +617,10 @@ const bindActiveNav = () => {
       }
     });
 
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1) {
+      activeId = sections.at(-1)?.id;
+    }
+
     navLinks.forEach((link) => {
       const isActive = link.getAttribute("href") === `#${activeId}`;
       link.classList.toggle("active", isActive);
@@ -612,6 +635,9 @@ const bindActiveNav = () => {
 const init = () => {
   renderSidebar();
   renderContent();
+  document.querySelectorAll(".friend-avatar img").forEach((image) => {
+    image.addEventListener("load", () => image.classList.add("is-loaded"), { once: true });
+  });
   renderIntroContacts();
   document.querySelector("#current-year").textContent = new Date().getFullYear();
   bindBibtexToggle();
