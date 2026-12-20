@@ -28,6 +28,7 @@ test("Links keeps all blog friends and opens each site in a new tab", () => {
     "https://whynot-yr.github.io/lyr-homepage/blog/",
     "https://yuhengna.github.io/",
     "https://www.shiiyu.xyz/",
+    "https://hzmsailor.github.io/",
   ]);
   assert.equal(html.match(/target="_blank" rel="noopener noreferrer"/g).length, urls.length);
   assert.ok(html.includes("Still falling."));

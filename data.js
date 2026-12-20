@@ -303,6 +303,7 @@ const siteData = {
     { name: "Yiran's blog", avatar: "./assets/yiran-li.svg", description: "someone's thoughts and ideas", url: "https://whynot-yr.github.io/lyr-homepage/blog/" },
     { name: "Yuheng Na", avatar: "./assets/yuheng-na.jpg", description: "Embodied AI & Robot Learning", url: "https://yuhengna.github.io/" },
     { name: "時雨のBlog", avatar: "https://www.shiiyu.xyz/img/optimized/texas-f6a2dc99ccfe-320.webp", description: "今天也要开心", url: "https://www.shiiyu.xyz/" },
+    { name: "Zimu Han", avatar: "https://hzmsailor.github.io/assets/files/avatar/avatar.png", description: "Robotic Manipulation and Vision-Language-Action Models (VLA)", url: "https://hzmsailor.github.io/" },
   ],
   honors: [
     {
