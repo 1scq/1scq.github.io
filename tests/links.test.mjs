@@ -9,7 +9,7 @@ const script = readFileSync(new URL("../script.js", import.meta.url), "utf8");
 vm.runInContext(data, context);
 vm.runInContext(script.replace(/\ninit\(\);\s*$/, ""), context);
 
-test("Links keeps all six blog friends and opens each site in a new tab", () => {
+test("Links keeps all blog friends and opens each site in a new tab", () => {
   const html = vm.runInContext("renderLinks(siteData.links)", context);
   const urls = [...html.matchAll(/href="([^"]+)"/g)].map(match => match[1]);
   assert.deepEqual(urls, [
@@ -19,8 +19,10 @@ test("Links keeps all six blog friends and opens each site in a new tab", () => 
     "https://axi404.top",
     "https://kevynf.github.io",
     "https://lhxzns.pages.dev",
+    "https://www.jackyhu.top/",
   ]);
-  assert.equal(html.match(/target="_blank" rel="noopener noreferrer"/g).length, 6);
+  assert.equal(html.match(/target="_blank" rel="noopener noreferrer"/g).length, urls.length);
+  assert.ok(html.includes("Still falling."));
   assert.match(html, /无穷的远方，无数的人们，都和我有关。/);
 });
 
