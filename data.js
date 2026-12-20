@@ -299,6 +299,7 @@ const siteData = {
     { name: "Dreamlifter", avatar: "https://dreamlifter.cc/media/profile-avatar.webp", description: "We live in a twilight world, And there are no friends at dusk.", url: "https://dreamlifter.cc/" },
     { name: "master's blog", avatar: "https://brianwang2007.com/favicon.svg", description: "hungry humble smart clarity", url: "https://brianwang2007.com" },
     { name: "Jiaxuan Zou", avatar: "https://jiaxuanzou0714.github.io/assets/img/headshot.png", description: "My research centers on pre-training and scaling.", url: "https://jiaxuanzou0714.github.io/" },
+    { name: "小周的笔记", avatar: "https://thezsc.com/avatar.jpg", description: "小周非常想赚钱赚钱", url: "https://thezsc.com" },
   ],
   honors: [
     {
