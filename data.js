@@ -295,6 +295,7 @@ const siteData = {
     { name: "K3vynf's Blog", avatar: "https://github.com/kevynf.png?size=256", description: "May the Force be with you.", url: "https://kevynf.github.io" },
     { name: "lhx's Blog", avatar: "https://lhxzns.pages.dev/head.jpg", description: "Though time may steal the years away, may your heart remain as young as yesterday.", url: "https://lhxzns.pages.dev" },
     { name: "Jacky's Blog", avatar: "https://www.jackyhu.top/avatar.jpg", description: "Still falling.", url: "https://www.jackyhu.top/" },
+    { name: "Chen Jing's Blog", avatar: "./assets/chen-jing.jpg", description: "Be global. Be Active.", url: "https://edwinjing-blog.com" },
   ],
   honors: [
     {

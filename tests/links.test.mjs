@@ -20,9 +20,12 @@ test("Links keeps all blog friends and opens each site in a new tab", () => {
     "https://kevynf.github.io",
     "https://lhxzns.pages.dev",
     "https://www.jackyhu.top/",
+    "https://edwinjing-blog.com",
   ]);
   assert.equal(html.match(/target="_blank" rel="noopener noreferrer"/g).length, urls.length);
   assert.ok(html.includes("Still falling."));
+  assert.ok(html.includes("Be global. Be Active."));
+  assert.ok(html.includes('src="./assets/chen-jing.jpg"'));
   assert.match(html, /无穷的远方，无数的人们，都和我有关。/);
 });
 
@@ -33,7 +36,7 @@ test("friend cards escape text and keep an initial when the avatar is unavailabl
   assert.match(html, />\s*A\s*<img/);
 });
 
-test("each card uses its own remote avatar for the decorative backdrop", () => {
+test("each card uses its own avatar for the decorative backdrop", () => {
   for (const item of vm.runInContext("siteData.links", context)) {
     const html = vm.runInContext("renderLinks", context)([item]);
     assert.ok(html.includes(`class="friend-backdrop" src="${item.avatar}" alt=""`));
