@@ -30,3 +30,11 @@ test("friend cards escape text and keep an initial when the avatar is unavailabl
   assert.match(html, /&lt;hi&gt;/);
   assert.match(html, />\s*A\s*<img/);
 });
+
+test("each card uses its own remote avatar for the decorative backdrop", () => {
+  for (const item of vm.runInContext("siteData.links", context)) {
+    const html = vm.runInContext("renderLinks", context)([item]);
+    assert.ok(html.includes(`class="friend-backdrop" src="${item.avatar}" alt=""`));
+    assert.equal(html.split(`src="${item.avatar}"`).length - 1, 2);
+  }
+});

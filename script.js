@@ -236,6 +236,7 @@ const renderProjects = (items) =>
 const renderLinks = (items) =>
   items.map(({ name, avatar, description, url }) => `
     <a class="friend-card" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(description)}">
+      <img class="friend-backdrop" src="${escapeHtml(avatar)}" alt="" loading="lazy" referrerpolicy="no-referrer" />
       <span class="friend-avatar" aria-hidden="true">
         ${escapeHtml(Array.from(name)[0].toUpperCase())}
         <img src="${escapeHtml(avatar)}" alt="" loading="lazy" referrerpolicy="no-referrer" />
@@ -635,7 +636,7 @@ const bindActiveNav = () => {
 const init = () => {
   renderSidebar();
   renderContent();
-  document.querySelectorAll(".friend-avatar img").forEach((image) => {
+  document.querySelectorAll(".friend-card img").forEach((image) => {
     image.addEventListener("load", () => image.classList.add("is-loaded"), { once: true });
   });
   renderIntroContacts();

@@ -711,6 +711,9 @@ a:hover {
 }
 
 .friend-card {
+  position: relative;
+  overflow: hidden;
+  height: 76px;
   display: flex;
   align-items: center;
   gap: 14px;
@@ -724,6 +727,22 @@ a:hover {
 .friend-card:focus-visible {
   border-color: var(--accent);
   background: var(--accent-soft);
+}
+
+.friend-backdrop {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 48%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  mask-image: linear-gradient(to right, transparent, #000 95%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.friend-backdrop.is-loaded {
+  opacity: 0.22;
 }
 
 .friend-avatar {
@@ -756,10 +775,17 @@ a:hover {
 }
 
 .friend-copy {
+  position: relative;
+  min-width: 0;
   display: grid;
   gap: 3px;
   line-height: 1.45;
-  overflow-wrap: anywhere;
+}
+
+.friend-copy > * {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .friend-copy strong {
