@@ -302,6 +302,7 @@ const siteData = {
     { name: "小周的笔记", avatar: "https://thezsc.com/avatar.jpg", description: "小周非常想赚钱赚钱", url: "https://thezsc.com" },
     { name: "Yiran's blog", avatar: "./assets/yiran-li.svg", description: "someone's thoughts and ideas", url: "https://whynot-yr.github.io/lyr-homepage/blog/" },
     { name: "Yuheng Na", avatar: "./assets/yuheng-na.jpg", description: "Embodied AI & Robot Learning", url: "https://yuhengna.github.io/" },
+    { name: "時雨のBlog", avatar: "https://www.shiiyu.xyz/img/optimized/texas-f6a2dc99ccfe-320.webp", description: "今天也要开心", url: "https://www.shiiyu.xyz/" },
   ],
   honors: [
     {
