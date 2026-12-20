@@ -31,6 +31,7 @@ test("Links keeps all blog friends and opens each site in a new tab", () => {
   assert.ok(html.includes("Still falling."));
   assert.ok(html.includes("Be global. Be Active."));
   assert.ok(html.includes('src="./assets/chen-jing.jpg"'));
+  assert.ok(html.includes('src="https://jiaxuanzou0714.github.io/assets/img/favicon.png"'));
   assert.ok(html.includes('src="./assets/yiran-li.svg"'));
   assert.match(html, /无穷的远方，无数的人们，都和我有关。/);
 });
