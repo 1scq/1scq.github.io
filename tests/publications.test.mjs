@@ -9,6 +9,19 @@ const script = readFileSync(new URL("../script.js", import.meta.url), "utf8");
 vm.runInContext(data, context);
 vm.runInContext(script.replace(/\ninit\(\);\s*$/, ""), context);
 
+test("each publication underlines only Chengqi Shi, preserving author markers", () => {
+  const styles = readFileSync(new URL("../styles.css", import.meta.url), "utf8");
+  assert.match(styles, /\.highlight-author\s*\{[^}]*text-decoration:\s*underline;/);
+  const renderAuthors = vm.runInContext("renderAuthors", context);
+  for (const { authors } of vm.runInContext("siteData.publications", context)) {
+    const html = renderAuthors(authors);
+    const highlighted = [...html.matchAll(/<span class="highlight-author">([^<]+)<\/span>/g)];
+    assert.equal(highlighted.length, 1);
+    assert.match(highlighted[0][1], /^Chengqi Shi\*?$/);
+    assert.ok(authors.some(author => author.name === highlighted[0][1]));
+  }
+});
+
 test("EgoLoAF has a Video link to the project film", () => {
   const html = vm.runInContext(
     'renderPublications(siteData.publications.filter(({ title }) => title.startsWith("EgoLoAF:")))',
