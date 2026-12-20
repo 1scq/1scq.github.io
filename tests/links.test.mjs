@@ -25,11 +25,13 @@ test("Links keeps all blog friends and opens each site in a new tab", () => {
     "https://brianwang2007.com",
     "https://jiaxuanzou0714.github.io/",
     "https://thezsc.com",
+    "https://whynot-yr.github.io/lyr-homepage/blog/",
   ]);
   assert.equal(html.match(/target="_blank" rel="noopener noreferrer"/g).length, urls.length);
   assert.ok(html.includes("Still falling."));
   assert.ok(html.includes("Be global. Be Active."));
   assert.ok(html.includes('src="./assets/chen-jing.jpg"'));
+  assert.ok(html.includes('src="./assets/yiran-li.svg"'));
   assert.match(html, /无穷的远方，无数的人们，都和我有关。/);
 });
 
