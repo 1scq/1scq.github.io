@@ -305,6 +305,7 @@ const siteData = {
     { name: "時雨のBlog", avatar: "https://www.shiiyu.xyz/img/optimized/texas-f6a2dc99ccfe-320.webp", description: "今天也要开心", url: "https://www.shiiyu.xyz/" },
     { name: "Zimu Han", avatar: "https://hzmsailor.github.io/assets/files/avatar/avatar.png", description: "Robotic Manipulation and Vision-Language-Action Models (VLA)", url: "https://hzmsailor.github.io/" },
     { name: "Yiming Zeng", avatar: "https://yimingzeng.top/images/profile.jpg", description: "Robot learning from human demonstrations and feedback", url: "https://yimingzeng.top/" },
+    { name: "Jianyu Zhao", avatar: "https://blackkingahah.github.io/Jianyu-Zhao.github.io/assets/profile-photo-DAQXoTMF.jpg", description: "Controllable video generation, GUI agents, embodied AI and computer vision", url: "https://blackkingahah.github.io/Jianyu-Zhao.github.io/" },
   ],
   honors: [
     {
