@@ -27,3 +27,16 @@ test("an experience with one logo renders it without a theme modifier", () => {
   assert.match(html, /class="experience-logo"\s+src="\.\/logo\.png" alt="Example"/);
   assert.equal((html.match(/<img /g) || []).length, 1);
 });
+
+test("the bio and SJTU internship link to the School of Computer Science", () => {
+  const { about, workExperience } = vm.runInContext("siteData", context);
+  const bio = about.paragraphs.join(" ");
+  const internship = workExperience.find(
+    ({ institution }) => institution === "Shanghai Jiao Tong University"
+  );
+  assert.equal(internship.url, "https://www.cs.sjtu.edu.cn/en/");
+  assert.equal(internship.role, "Research Intern, School of Computer Science");
+  assert.ok(bio.includes('href="' + internship.url + '"'));
+  assert.match(bio, /School of Computer Science, Shanghai Jiao Tong University/);
+  assert.doesNotMatch(bio, /Yao Mu|yaomarkmu|ScaleLab/i);
+});
