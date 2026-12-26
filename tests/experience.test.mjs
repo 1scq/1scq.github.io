@@ -34,6 +34,8 @@ test("the bio and SJTU internship link to the School of Computer Science", () =>
   const internship = workExperience.find(
     ({ institution }) => institution === "Shanghai Jiao Tong University"
   );
+  assert.equal(internship.period, "February 2026 - December 2026");
+  assert.doesNotMatch(bio, /especially vision-language-action|I'm a research intern/);
   assert.equal(internship.url, "https://www.cs.sjtu.edu.cn/en/");
   assert.equal(internship.role, "Research Intern, School of Computer Science");
   assert.ok(bio.includes('href="' + internship.url + '"'));

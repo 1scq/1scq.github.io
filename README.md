@@ -7,6 +7,7 @@ Run the automated animation checks with `node --test tests/*.test.*`.
 See [opening animation notes](docs/opening-animation.md) for behavior and attribution.
 
 Rebuild the CV with `python3 src/build_cv.py` (requires ReportLab and Pillow).
+Use `python3 src/build_cv.py --lang zh` for the separate Chinese PDF.
 See [CV editing notes](docs/cv/README.md) for content, fonts, and publishing steps.
 
 The homepage uses a RubberSegment-style elastic control for System (default),

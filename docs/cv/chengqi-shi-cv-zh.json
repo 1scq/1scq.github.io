@@ -1,0 +1,152 @@
+{
+  "sections": [
+    {
+      "title": "个人简介",
+      "entries": [
+        {
+          "title": "西安交通大学少年班计算机专业本科生，研究方向为具身智能与人形机器人。"
+        }
+      ]
+    },
+    {
+      "title": "教育背景",
+      "entries": [
+        {
+          "title": "<b>西安交通大学</b>",
+          "date": "2025.09 - 至今",
+          "lines": [
+            "计算机科学与技术，本科在读"
+          ]
+        },
+        {
+          "title": "<b>西安交通大学</b>",
+          "date": "2023.09 - 2025.07",
+          "lines": [
+            "少年班预科阶段"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "学术论文",
+      "note": "* 共同一作。",
+      "entries": [
+        {
+          "title": "<b>EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances</b>",
+          "lines": [
+            "Yiming Zeng*, Jiangyuxuan Dai*, Yuheng Na*, TAN ZHU XUAN, Zihan Lin, Xinfang Qi, Shijian Zhang, <b>Chengqi Shi</b>, Yihan Kuang, Zhide Zhong, Junjie He, Junfeng Li, Zimu Han, Naipeng Li, Haoang Li.",
+            "<i>已投稿</i>，2026.11。<a href=\"https://arxiv.org/abs/2611.32260\" color=\"#365f73\">论文</a> | <a href=\"https://egoloaf.github.io/\" color=\"#365f73\">项目</a>",
+            "将第一视角人类演示转化为人形机器人训练数据，利用手-物可供性引导 VLA 后训练。"
+          ]
+        },
+        {
+          "title": "<b>SP-HLM: Sparse-Pose-Driven Motion Generation and Whole-Body Control for Humanoid Loco-Manipulation</b>",
+          "lines": [
+            "Zhaohui Yang*, Quanbao Lin*, <b>Chengqi Shi*</b>, Zhenglang Weng, Jicheng Lin, Boyu Chen, Tengjie Zhu, Guanzhu Ren, Jiahao Xu, Yang Feng, Xiaokang Yang, Yao Mu.",
+            "<i>arXiv:2610.30044，已投稿</i>，2026.10。<a href=\"https://arxiv.org/abs/2610.30044\" color=\"#365f73\">论文</a> | <a href=\"https://sp-hlm.github.io/\" color=\"#365f73\">项目</a>",
+            "通过稀疏身体位姿与学习得到的运动先验，衔接 VLA 预测、实时动作生成及人形机器人全身控制。"
+          ]
+        },
+        {
+          "title": "<b>FluxVLA Engine: A One-Stop VLA Engineering Platform for Embodied Intelligence</b>",
+          "lines": [
+            "Flux Team",
+            "<i>arXiv:2609.17210</i>，2026.09。 <a href=\"https://arxiv.org/abs/2609.17210\" color=\"#365f73\">论文</a> | <a href=\"https://github.com/FluxVLA/FluxVLA\" color=\"#365f73\">代码</a>",
+            "统一具身策略训练、仿真评估、人在回路纠正和真机部署的开源工程平台。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "科研与实习",
+      "entries": [
+        {
+          "title": "<b>逐际动力（LimX Dynamics）</b>",
+          "date": "2026.08 - 至今",
+          "lines": [
+            "具身智能算法实习生"
+          ]
+        },
+        {
+          "title": "<b>上海交通大学 ScaleLab</b>",
+          "date": "2026.02 - 2026.12",
+          "lines": [
+            "科研实习生 | 导师：Yao Mu 教授",
+            "研究人形机器人全身移动操作与世界模型。"
+          ]
+        },
+        {
+          "title": "<b>西安交通大学人工智能与机器人研究所</b>",
+          "date": "2025.04 - 2026.03",
+          "lines": [
+            "科研实习生 | 强化学习与图像生成模型。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "荣誉奖项",
+      "entries": [
+        {
+          "title": "<b>优秀奖（14/1855）</b>，蚂蚁灵波首届具身大模型挑战赛",
+          "date": "2026.11",
+          "lines": [
+            "入围决赛，参加现场黑客松。"
+          ],
+          "gap": 4
+        },
+        {
+          "title": "<b>三等奖学金</b>，西安交通大学",
+          "date": "2026.10",
+          "gap": 4
+        },
+        {
+          "title": "<b>优秀学生</b>，西安交通大学",
+          "date": "2026.10",
+          "gap": 4
+        },
+        {
+          "title": "<b>全国二等奖</b>，RoboCup 机器人世界杯中国赛",
+          "date": "2026.10",
+          "gap": 4
+        },
+        {
+          "title": "<b>全国一等奖</b>，RoboCup 专项赛",
+          "date": "2026.08",
+          "lines": [
+            "队长，三维物体识别赛项。"
+          ],
+          "gap": 4
+        },
+        {
+          "title": "<b>Honorable Mention</b>，美国大学生数学建模竞赛（MCM）",
+          "date": "2026.05",
+          "gap": 4
+        },
+        {
+          "title": "<b>全国一等奖</b>，全国大学生物理实验竞赛",
+          "date": "2025.11",
+          "gap": 4
+        },
+        {
+          "title": "<b>省级三等奖</b>，蓝桥杯",
+          "date": "2025.05",
+          "gap": 4
+        }
+      ]
+    },
+    {
+      "title": "专业技能",
+      "entries": [
+        {
+          "title": "<b>编程语言：</b>Python、C/C++、JavaScript/HTML/CSS、Bash、MATLAB",
+          "lines": [
+            "<b>工具与环境：</b>PyTorch、ROS2、OpenCV、Git、LaTeX；Ubuntu/Linux",
+            "<b>机器人平台：</b>松灵 AgileX Cobot Magic、宇树 Unitree G1 人形机器人",
+            "<b>语言能力：</b>中文（母语）、英语（CET-6）"
+          ]
+        }
+      ]
+    }
+  ]
+}

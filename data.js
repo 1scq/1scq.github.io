@@ -29,8 +29,8 @@ const siteData = {
   about: {
     title: "About Me",
     paragraphs: [
-      "I'm an undergraduate studying computer science at <strong>Xi'an Jiaotong University (XJTU)</strong>, where I entered the <strong>Young Gifted Class</strong> at age 15. I'm interested in <strong>embodied intelligence and humanoid robotics</strong>, especially vision-language-action (VLA) models, world models, and reinforcement learning.",
-      "I'm a research intern at the <a href=\"https://www.cs.sjtu.edu.cn/en/\" target=\"_blank\" rel=\"noreferrer\"><strong>School of Computer Science, Shanghai Jiao Tong University</strong></a>. I'm also an algorithm intern at <a href=\"https://www.limxdynamics.com/\" target=\"_blank\" rel=\"noreferrer\"><strong>LimX Dynamics</strong></a>. My current work focuses on whole-body manipulation for humanoid robots.",
+      "I'm an undergraduate studying computer science at <strong>Xi'an Jiaotong University (XJTU)</strong>, where I entered the <strong>Young Gifted Class</strong> at age 15. I'm interested in <strong>embodied intelligence and humanoid robotics</strong>.",
+      "I was a research intern at the <a href=\"https://www.cs.sjtu.edu.cn/en/\" target=\"_blank\" rel=\"noreferrer\"><strong>School of Computer Science, Shanghai Jiao Tong University</strong></a>. I'm currently an algorithm intern at <a href=\"https://www.limxdynamics.com/\" target=\"_blank\" rel=\"noreferrer\"><strong>LimX Dynamics</strong></a>. My current work focuses on whole-body manipulation for humanoid robots.",
       "In my free time, I enjoy climbing, frisbee, and playing guitar. If you'd like to talk research or explore a collaboration, feel free to <a href=\"./assets/wechat-qr.jpg\" data-wechat-trigger aria-haspopup=\"dialog\" aria-controls=\"wechat-contact\">reach out on WeChat</a>."
     ],
     notice:
@@ -71,7 +71,7 @@ const siteData = {
     {
       institution: "Shanghai Jiao Tong University",
       role: "Research Intern, School of Computer Science",
-      period: "February 2026 - Present",
+      period: "February 2026 - December 2026",
       logo: "./asserts/sjtu.png",
       logoAlt: "Shanghai Jiao Tong University logo",
       url: "https://www.cs.sjtu.edu.cn/en/",
@@ -102,7 +102,7 @@ const siteData = {
       image: "./assets/egoloaf-project-film.jpg",
       hoverImage: "./assets/egoloaf-project-film.gif",
       imageAlt: "EgoLoAF project film opening slide with the paper title, authors, and participating institutions",
-      venue: "Under Review, 2026.11",
+      venue: "In Submission, 2026.11",
       authors: [
         { name: "Yiming Zeng*" },
         { name: "Jiangyuxuan Dai*" },
@@ -143,7 +143,7 @@ const siteData = {
       image: "./assets/sp-hlm-cover.jpg",
       hoverImage: "./assets/sp-hlm-cover.gif",
       imageAlt: "SP-HLM project video title over a montage of simulated and real humanoid robot demonstrations",
-      venue: "arXiv preprint, Under Review, 2026.10",
+      venue: "arXiv preprint, In Submission, 2026.10",
       authors: [
         { name: "Zhaohui Yang*" },
         { name: "Quanbao Lin*" },
@@ -178,32 +178,7 @@ const siteData = {
       hoverImage: "./assets/fluxvla-demo-cover.gif",
       imageAlt: "FluxVLA Engine real-robot demos: mobile manipulation, tabletop tidying, bimanual cloth folding, and object retrieval from a bag",
       venue: "Tech Report, 2026.09",
-      authors: [
-        { name: "Yinhao Li" },
-        { name: "Weixin Mao" },
-        { name: "Zihan Lan" },
-        { name: "Jikun Rong" },
-        { name: "Qirui Hu" },
-        { name: "Yiming Zhang" },
-        { name: "Weipeng Deng" },
-        { name: "Bowen Shen" },
-        { name: "Minzhao Zhu" },
-        { name: "Yiming Mao" },
-        { name: "Yan Yang" },
-        { name: "Chenguang Cui" },
-        { name: "Hongyuan Chen" },
-        { name: "Xu Huang" },
-        { name: "Zheyi Zhao" },
-        { name: "Pinxi Shen" },
-        { name: "Bozhen He" },
-        { name: "Zhen Fu" },
-        { name: "Yifan Wang" },
-        { name: "Zexin Zhang" },
-        { name: "Ang Gao" },
-        { name: "Haoyu Chen" },
-        { name: "Chengqi Shi", highlight: true },
-        { name: "Hua Chen" },
-      ],
+      authors: [{ name: "Flux Team" }],
       summary:
         "An open, configuration-driven platform unifying embodied-policy training, simulation evaluation, human-in-the-loop correction, and real-robot deployment in a reproducible data-to-deployment workflow.",
       paperUrl: "https://arxiv.org/pdf/2609.17210",
